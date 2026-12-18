@@ -12,7 +12,7 @@ import React from "react";
 import { BrowserRouter as Router, Routes, Route} from "react-router-dom"
 
 const mysql = require("mysql");
-let con = mysql.createConnection({host:"localhost", user:"root", password:"0311"});
+let con = mysql.createConnection({host:"localhost", user:"root", password:""});
 
 con.connect((e) => {if (e) {throw e;}});
 
@@ -26,7 +26,6 @@ app.use(bodyParser.urlencoded({extended:false}));
 //     db: "App",
 //     collection:  "user's Album"
 // };
-// const MONGO_CONNECTION_STRING = "mongodb+srv://soheeim37:Rk9QlQpT4rvLVTsc@cluster0.ysabwsw.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 // const client = new MongoClient(MONGO_CONNECTION_STRING, { 
 //     serverApi: ServerApiVersion.v1 
 // });
