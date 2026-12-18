@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title><%= Album %></title>
+    </head>
+    <body>
+        <h1>All Images in this collection</h1>
+        <p>Click the File Upload Button to </p>
+        <form action="/add" method="post" enctype="multipart/form-data">
+            <input type="file" name="filename">
+            <input type="submit">
+            <br>
+            <br>
+        </form>
+        <a href="/deleteAll" onclick="return confirm('Do you want to delete all photos in this album?')">Delete all</a>
+        <br>
+        <%- content %>
+        <div>
+            
+        </div>
+    </body>
+</html>

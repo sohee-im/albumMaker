@@ -1,0 +1,25 @@
+{
+  "name": "albummaker",
+  "version": "1.0.0",
+  "description": "This project is aimed to build a web application that is linked with databases.\\n Objective of the program: In a collection of images/photos, sorts/creates selection of n most liked images. Add participants to like certain images to see what is the most \"popular\" photo. Three main functionalities: Add photos to collection Sort photos based of number of likes > Create collection here",
+  "main": "albumpage.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "react-scripts start"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@auth0/auth0-react": "^2.11.0",
+    "body-parser": "^2.2.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "mongodb": "^6.17.0",
+    "multer": "^2.0.1",
+    "mysql": "^2.18.1",
+    "path": "^0.12.7",
+    "react": "^19.2.3",
+    "sequelize": "^6.37.7"
+  }
+}

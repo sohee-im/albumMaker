@@ -1,0 +1,12 @@
+This project is aimed to build a web application that is linked with databases.\n
+Objective of the program: In a collection of images/photos, sorts/creates selection of n most liked images.
+Add participants to like certain images to see what is the most "popular" photo.
+Three main functionalities:
+Add photos to collection
+Sort photos based of number of likes > Create collection here
+
+LogIn > List of Albums > in an Album Collections, 
+
+Use Relational Database.
+Database of user informations --> link with Albums --> link with photos
+so list of users & list of Albums for each users & list of photos
